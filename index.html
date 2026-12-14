@@ -30,15 +30,21 @@
   footer{border-top:1px solid var(--line);padding-top:24px;color:var(--muted);font-size:.9rem;text-align:center}
   footer a{color:var(--accent);text-decoration:none}
   @media(max-width:560px){h1{font-size:2rem}.wrap{padding:40px 18px}}
+  body.light{--bg:#f6f8fa;--bg2:#eaeef2;--card:#ffffff;--line:#d0d7de;--text:#1f2328;--muted:#57606a}
+  body.light .card p{color:#3a424c}
+  .avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);margin-bottom:20px}
+  .theme-btn{position:fixed;top:18px;right:18px;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;font-size:.9rem}
 </style>
 </head>
 <body>
+<button class="theme-btn" onclick="document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'🌙 Dark':'☀️ Light'">☀️ Light</button>
 <div class="wrap">
+  <img class="avatar" src="profile.jpg" alt="Muhammad Sayyaf" />
   <span class="badge">Open to work · Pamekasan, Indonesia</span>
   <h1>Hi, I'm <span class="grad">Muhammad Sayyaf</span></h1>
   <p class="tagline">Elementary Education Graduate 🎓 | Educator &amp; Content Writer ✍️ | Learning Web Development 🌱</p>
   <div class="links">
-    <a class="btn-primary" href="https://www.linkedin.com/in/muhammad-sayyaf-id/">LinkedIn</a>
+    <a class="btn-primary" href="https://www.linkedin.com/in/muhammad-sayyaf-id/">💬 Message me on LinkedIn</a>
     <a class="btn-ghost" href="https://github.com/MhmdSayyaf">GitHub</a>
     <a class="btn-ghost" href="https://instagram.com/zouliouz">Instagram</a>
   </div>
